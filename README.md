@@ -1,5 +1,9 @@
 # BRANA · EH KOM
 
+[![BRANA • EH KOM — Organelle stereo sampler, revision 10](brana-banner.jpg)](https://patchstorage.com/brana-%c2%b7-eh-kom/)
+
+**[BRANA on Patchstorage](https://patchstorage.com/brana-%c2%b7-eh-kom/)** · Organelle community page and free patch download.
+
 **Stereo sampler, tape micro-loops and sliced echoes for Critter & Guitari Organelle.** A patch from the XENOMORPH series, built in Pure Data Vanilla.
 
 Record a sound, play it from the keyboard, then catch it again as a tiny tape loop or a string of echoes from different moments. BRANA captures up to 12 seconds of stereo audio and can layer up to four notes in Latch mode.
